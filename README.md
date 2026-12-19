@@ -38,3 +38,5 @@ docker run -d --name quiz-constructor -p 8000:8000 -v quiz_constructor_data:/dat
 ## Публикация
 
 GitHub Actions запускает тесты и ESLint при Pull Request в `main`, а после успешных проверок собирает и публикует сайт в GitHub Pages.
+
+Автоматические тесты и проверка оформления запускаются при создании Pull Request.
